@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ulaş</string>
+    <string name="title_location">Konum</string>
+    <string name="title_camera">Kamera</string>
+    <string name="title_file_share">Dosya Paylaşımı</string>
+</resources>

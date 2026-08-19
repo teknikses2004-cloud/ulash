@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_location"
+        android:icon="@drawable/ic_location"
+        android:title="Konum" />
+    <item
+        android:id="@+id/navigation_camera"
+        android:icon="@drawable/ic_camera"
+        android:title="Kamera" />
+    <item
+        android:id="@+id/navigation_file_share"
+        android:icon="@drawable/ic_share"
+        android:title="Dosya" />
+</menu>
